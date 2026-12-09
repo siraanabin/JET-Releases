@@ -42,7 +42,7 @@ Each release page contains its version number, available APK files, and any upda
 
 ## Help & feedback
 
-If you encounter an installation problem, download issue, or app bug, please report it through the project's official support channel.
+Have a question, found a bug, or want to suggest an improvement? Open the **Feedback** option inside the JET app and send your message directly from there. Including your app version and a short description of the issue will help us investigate it.
 
 ## Privacy & source code
 
